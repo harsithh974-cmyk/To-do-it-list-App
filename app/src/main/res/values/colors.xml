@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Navy & Violet SaaS Palette (Light Mode) -->
+    <color name="navy_950">#0B1120</color>
+    <color name="navy_900">#0F172A</color>
+    <color name="navy_800">#1E293B</color>
+    <color name="navy_700">#334155</color>
+
+    <color name="violet_700">#6D28D9</color>
+    <color name="violet_600">#7C3AED</color>
+    <color name="violet_500">#8B5CF6</color>
+    <color name="violet_200">#DDD6FE</color>
+    <color name="violet_100">#EDE9FE</color>
+    <color name="violet_50">#F5F3FF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="bg_app">#F4F7FB</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_alt">#F1F5F9</color>
+    <color name="stroke_subtle">#E2E8F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_on_navy">#FFFFFF</color>
+    <color name="text_on_navy_muted">#CBD5E1</color>
+
+    <!-- Priority & Status Semantic Colors -->
+    <color name="priority_high">#EF4444</color>
+    <color name="priority_high_bg">#FEE2E2</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_medium_bg">#FEF3C7</color>
+    <color name="priority_low">#10B981</color>
+    <color name="priority_low_bg">#D1FAE5</color>
+
+    <color name="overdue_red">#DC2626</color>
+    <color name="overdue_bg">#FEE2E2</color>
+
+    <!-- Category Accent Colors -->
+    <color name="cat_work">#7C3AED</color>
+    <color name="cat_personal">#3B82F6</color>
+    <color name="cat_study">#0EA5E9</color>
+    <color name="cat_health">#10B981</color>
+    <color name="cat_shopping">#F59E0B</color>
+    <color name="cat_finance">#EC4899</color>
+    <color name="cat_general">#64748B</color>
+
+    <color name="swipe_delete_bg">#EF4444</color>
+    <color name="nav_bar_bg">#FFFFFF</color>
+    <color name="nav_indicator">#EDE9FE</color>
+</resources>

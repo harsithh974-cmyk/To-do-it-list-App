@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskFlow – Smart To-Do List</string>
+    <string name="app_short_name">TaskFlow</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_completed">Completed</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Daily Dashboard</string>
+    <string name="quick_add_hint">Quick add a task…</string>
+    <string name="categories_label">Categories</string>
+    <string name="todays_focus_label">Today &amp; Priority Focus</string>
+    <string name="view_all">View All</string>
+
+    <!-- All Tasks -->
+    <string name="all_tasks_title">All Tasks</string>
+    <string name="search_hint">Search tasks, notes, categories…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_high">High</string>
+    <string name="filter_medium">Medium</string>
+    <string name="filter_low">Low</string>
+
+    <!-- Task Form -->
+    <string name="create_task_title">Create New Task</string>
+    <string name="edit_task_title">Edit Task</string>
+    <string name="task_title_label">Task Title</string>
+    <string name="task_title_hint">e.g. Review sprint proposal</string>
+    <string name="task_desc_label">Description (Optional)</string>
+    <string name="task_desc_hint">Add notes, links, or checklist details…</string>
+    <string name="priority_label">Priority</string>
+    <string name="category_label">Category</string>
+    <string name="due_date_label">Due Date &amp; Time</string>
+    <string name="remind_me_label">Remind me</string>
+    <string name="save_task_create">Create Task</string>
+    <string name="save_task_edit">Save Changes</string>
+    <string name="delete_task">Delete Task</string>
+
+    <!-- Completed & Stats -->
+    <string name="completed_title">Completed Tasks</string>
+    <string name="clear_completed">Clear All</string>
+    <string name="stats_title">Productivity Analytics</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="app_version_label">TaskFlow v1.0.0 • Local SQLite &amp; SharedPreferences</string>
+</resources>
